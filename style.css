@@ -1,0 +1,125 @@
+/* --- Базові стилі --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0a0a0a;
+    color: #e5e7eb;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* --- Hero секція --- */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #7f00ff, #e100ff);
+    color: white;
+}
+
+.hero .highlight {
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #7f00ff;
+}
+
+.hero p {
+    margin: 10px 0 30px;
+    font-size: 1.2rem;
+}
+
+/* --- Кнопки --- */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: 2px solid #7f00ff;
+    border-radius: 10px;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: #7f00ff;
+    box-shadow: 0 0 15px #7f00ff, 0 0 30px #e100ff;
+    transform: translateY(-4px);
+}
+
+/* --- Портфоліо --- */
+.portfolio {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.portfolio h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+    background: linear-gradient(90deg, #ff00cc, #3333ff);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #ff00cc, 0 0 40px #3333ff;
+}
+
+.project h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: #ff00cc;
+}
+
+.project .tech {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+.project .links a {
+    margin-right: 15px;
+    color: #00ffff;
+    transition: color 0.3s ease;
+}
+
+.project .links a:hover {
+    color: #ff00cc;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 50px;
+    border-top: 1px solid #333;
+}
+
+footer a {
+    color: #00ffff;
+}
+
